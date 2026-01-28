@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset ="UTF-8"/>
+        <meta name = "viewport" content="width=device-width initial-scale=1.0"/>
+        <title>Chromebook</title>
+        <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Playpen+Sans&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="flavorlessStyle.js" />
+        <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+    </head>
+    <body>
+        <h1>Creating with a Chromebook</h1>
+        <h3>A guide to creating websites on a chromebook on a website created on a chromebook (without css)</h3>
+        <button onclick="JSHatesMe()">Make it Pretty</button> <button onclick="JSHatesMeMore()">Make it an Eyesore</button>
+
+        <script>
+        function JSHatesMe() {
+            document.body.style.backgroundColor = "lightpink";
+        }
+        </script>
+        <script>
+        function JSHatesMeMore() {
+            document.body.style.backgroundColor = "yellow";
+            var all = document.getElementsByTagName("*");
+
+            for(var i=0, max=all.length; i < max; i++) {
+            all[i].style.color = "red";
+            } //had to steal this code from stack overflow bc what is this
+        }
+        </script>
+        
+        <h4>1. Put on some nice tunes</h4>
+        <p>Chromebooks aren't really known for their performance capabilities... prepare for a lot of lagging and waiting for letters to load as you type them. As you wait, I find listening to some fun music to be good practice. Here's some music to listen to while you read/code(in a video that I would usually hide with css)!</p>
+        <iframe src="https://www.youtube.com/embed/qhHM8mIettQ?si=TagMAD1sOU4uONDP"</iframe></iframe>
+
+        <h4>If you haven't already, set up your linux environment</h4>
+        <p>VSCode hates chrome for some reason, so you first need to make sure that you have a linux environment set up in your settings. Make sure that you download VSCode. You can find a tutorial <a href = "https://code.visualstudio.com/blogs/2020/12/03/chromebook-get-started">here</a>!</p>
+        
+        <h4>Actually coding</h4>
+        <p>Now that you finally have the tools you need, the coding can begin! To start off, make a file</p>
+    </body>
+    
+
+
+</html>
